@@ -1,0 +1,33 @@
+{
+  "dependencies": {
+    "lucide-react": "^0.544.0",
+    "next": "^15.3.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.7",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^15.5.31",
+    "prettier": "^3.10.3",
+    "typescript": "^5.8.3"
+  },
+  "name": "afra-admin-panel",
+  "private": false,
+  "scripts": {
+    "dev": "next dev -p 3105",
+    "build": "next build",
+    "start": "next start -p 3105",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write ."
+  },
+  "version": "1.0.0",
+  "description": "Persian RTL e-commerce admin panel built with Next.js",
+  "author": "Mohammad Reza Hosseini",
+  "license": "MIT"
+}
