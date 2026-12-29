@@ -1,173 +1,173 @@
-# پنل مدیریت اَفرا
+# AFRA Admin Panel
 
 <p align="center">
-  پنل مدیریت فروشگاه اینترنتی با Next.js و TypeScript — فارسی و راست‌چین، تم روشن و تیره، آماده اتصال به وب‌سرویس.
+  An e-commerce admin panel built with Next.js and TypeScript — Persian RTL interface, light and dark themes, ready to connect to a web service.
 </p>
 
-![پنل مدیریت اَفرا](docs/media/banner-dark.jpg)
+![AFRA Admin Panel](docs/media/banner-dark.jpg)
 
 <p align="center">
-  <a href="docs/media/record-panel.webm">▶ مشاهده ویدیوی معرفی پنل</a>
+  <a href="docs/media/record-panel.webm">▶ Watch the panel introduction video</a>
 </p>
 
-## امکانات
+## Features
 
-- **داشبورد فروش** با چارت‌های تعاملی و انیمیشن ورود
-- **سفارش‌ها:** لیست، جزئیات، استپر وضعیت، کد رهگیری و چاپ فاکتور
-- **محصولات:** صفحه ساخت و ویرایش کامل با گالری، ویژگی، تنوع، ارسال و سئو
-- دسته‌بندی، انبار و موجودی، مشتریان، کوپن و تخفیف با تقویم شمسی
-- گزارش درآمد و فروش با خروجی CSV
-- پشتیبانی آنلاین، اعلان‌ها، کاربران و نقش‌ها، تنظیمات و پروفایل
-- جستجوی سراسری، جدول قابل مرتب‌سازی، فیلتر و صفحه‌بندی
-- ویرایش و حذف همه رکوردها در همه بخش‌ها
-- آیکون نازک تک‌رنگ Lucide و فونت لحظه
+- **Sales dashboard** with interactive charts and entrance animations
+- **Orders:** list, details, status stepper, tracking code, and invoice printing
+- **Products:** full create/edit pages with gallery, attributes, variants, shipping, and SEO
+- Categories, inventory and stock, customers, coupons and discounts with a Jalali date picker
+- Revenue and sales reports with CSV export
+- Online support, notifications, users and roles, settings, and profile
+- Global search, sortable tables, filters, and pagination
+- Edit and delete every record in every section
+- Thin monochrome Lucide icons and the Lahzeh typeface
 
-## گالری
+## Gallery
 
-### نسخه وب — تم تیره
+### Web — Dark theme
 
 <table align="center">
 <tr>
-<td align="center" width="50%"><img src="docs/media/dark/dashboard.jpg" width="420" alt="داشبورد"><br><sub>داشبورد</sub></td>
-<td align="center" width="50%"><img src="docs/media/dark/orders.jpg" width="420" alt="سفارش‌ها"><br><sub>سفارش‌ها</sub></td>
+<td align="center" width="50%"><img src="docs/media/dark/dashboard.jpg" width="420" alt="Dashboard"><br><sub>Dashboard</sub></td>
+<td align="center" width="50%"><img src="docs/media/dark/orders.jpg" width="420" alt="Orders"><br><sub>Orders</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="docs/media/dark/order-detail.jpg" width="420" alt="جزئیات سفارش"><br><sub>جزئیات سفارش</sub></td>
-<td align="center" width="50%"><img src="docs/media/dark/products.jpg" width="420" alt="محصولات"><br><sub>محصولات</sub></td>
+<td align="center" width="50%"><img src="docs/media/dark/order-detail.jpg" width="420" alt="Order details"><br><sub>Order details</sub></td>
+<td align="center" width="50%"><img src="docs/media/dark/products.jpg" width="420" alt="Products"><br><sub>Products</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="docs/media/dark/product-new.jpg" width="420" alt="ساخت محصول"><br><sub>ساخت محصول</sub></td>
-<td align="center" width="50%"><img src="docs/media/dark/product-edit.jpg" width="420" alt="ویرایش محصول"><br><sub>ویرایش محصول</sub></td>
+<td align="center" width="50%"><img src="docs/media/dark/product-new.jpg" width="420" alt="Create product"><br><sub>Create product</sub></td>
+<td align="center" width="50%"><img src="docs/media/dark/product-edit.jpg" width="420" alt="Edit product"><br><sub>Edit product</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="docs/media/dark/categories.jpg" width="420" alt="دسته‌بندی‌ها"><br><sub>دسته‌بندی‌ها</sub></td>
-<td align="center" width="50%"><img src="docs/media/dark/inventory.jpg" width="420" alt="انبار و موجودی"><br><sub>انبار و موجودی</sub></td>
+<td align="center" width="50%"><img src="docs/media/dark/categories.jpg" width="420" alt="Categories"><br><sub>Categories</sub></td>
+<td align="center" width="50%"><img src="docs/media/dark/inventory.jpg" width="420" alt="Inventory"><br><sub>Inventory</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="docs/media/dark/customers.jpg" width="420" alt="مشتریان"><br><sub>مشتریان</sub></td>
-<td align="center" width="50%"><img src="docs/media/dark/coupons.jpg" width="420" alt="کوپن‌ها"><br><sub>کوپن‌ها</sub></td>
+<td align="center" width="50%"><img src="docs/media/dark/customers.jpg" width="420" alt="Customers"><br><sub>Customers</sub></td>
+<td align="center" width="50%"><img src="docs/media/dark/coupons.jpg" width="420" alt="Coupons"><br><sub>Coupons</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="docs/media/dark/reports.jpg" width="420" alt="گزارش‌ها"><br><sub>گزارش‌ها</sub></td>
-<td align="center" width="50%"><img src="docs/media/dark/notifications.jpg" width="420" alt="اعلان‌ها"><br><sub>اعلان‌ها</sub></td>
+<td align="center" width="50%"><img src="docs/media/dark/reports.jpg" width="420" alt="Reports"><br><sub>Reports</sub></td>
+<td align="center" width="50%"><img src="docs/media/dark/notifications.jpg" width="420" alt="Notifications"><br><sub>Notifications</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="docs/media/dark/support.jpg" width="420" alt="پشتیبانی"><br><sub>پشتیبانی</sub></td>
-<td align="center" width="50%"><img src="docs/media/dark/users.jpg" width="420" alt="کاربران و نقش‌ها"><br><sub>کاربران و نقش‌ها</sub></td>
+<td align="center" width="50%"><img src="docs/media/dark/support.jpg" width="420" alt="Support"><br><sub>Support</sub></td>
+<td align="center" width="50%"><img src="docs/media/dark/users.jpg" width="420" alt="Users and roles"><br><sub>Users and roles</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="docs/media/dark/settings.jpg" width="420" alt="تنظیمات"><br><sub>تنظیمات</sub></td>
-<td align="center" width="50%"><img src="docs/media/dark/profile.jpg" width="420" alt="پروفایل"><br><sub>پروفایل</sub></td>
+<td align="center" width="50%"><img src="docs/media/dark/settings.jpg" width="420" alt="Settings"><br><sub>Settings</sub></td>
+<td align="center" width="50%"><img src="docs/media/dark/profile.jpg" width="420" alt="Profile"><br><sub>Profile</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="docs/media/dark/login.jpg" width="420" alt="ورود"><br><sub>ورود</sub></td>
+<td align="center" width="50%"><img src="docs/media/dark/login.jpg" width="420" alt="Sign in"><br><sub>Sign in</sub></td>
 <td width="50%"></td>
 </tr>
 </table>
 
 <details>
-<summary><b>نسخه وب — تم روشن</b> (برای مشاهده کلیک کنید)</summary>
+<summary><b>Web — Light theme</b> (click to expand)</summary>
 
 <br>
 
-![پنل مدیریت اَفرا — تم روشن](docs/media/banner-light.jpg)
+![AFRA Admin Panel — Light theme](docs/media/banner-light.jpg)
 
 <table align="center">
 <tr>
-<td align="center" width="50%"><img src="docs/media/light/dashboard.jpg" width="420" alt="داشبورد"><br><sub>داشبورد</sub></td>
-<td align="center" width="50%"><img src="docs/media/light/orders.jpg" width="420" alt="سفارش‌ها"><br><sub>سفارش‌ها</sub></td>
+<td align="center" width="50%"><img src="docs/media/light/dashboard.jpg" width="420" alt="Dashboard"><br><sub>Dashboard</sub></td>
+<td align="center" width="50%"><img src="docs/media/light/orders.jpg" width="420" alt="Orders"><br><sub>Orders</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="docs/media/light/order-detail.jpg" width="420" alt="جزئیات سفارش"><br><sub>جزئیات سفارش</sub></td>
-<td align="center" width="50%"><img src="docs/media/light/products.jpg" width="420" alt="محصولات"><br><sub>محصولات</sub></td>
+<td align="center" width="50%"><img src="docs/media/light/order-detail.jpg" width="420" alt="Order details"><br><sub>Order details</sub></td>
+<td align="center" width="50%"><img src="docs/media/light/products.jpg" width="420" alt="Products"><br><sub>Products</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="docs/media/light/product-new.jpg" width="420" alt="ساخت محصول"><br><sub>ساخت محصول</sub></td>
-<td align="center" width="50%"><img src="docs/media/light/product-edit.jpg" width="420" alt="ویرایش محصول"><br><sub>ویرایش محصول</sub></td>
+<td align="center" width="50%"><img src="docs/media/light/product-new.jpg" width="420" alt="Create product"><br><sub>Create product</sub></td>
+<td align="center" width="50%"><img src="docs/media/light/product-edit.jpg" width="420" alt="Edit product"><br><sub>Edit product</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="docs/media/light/categories.jpg" width="420" alt="دسته‌بندی‌ها"><br><sub>دسته‌بندی‌ها</sub></td>
-<td align="center" width="50%"><img src="docs/media/light/inventory.jpg" width="420" alt="انبار و موجودی"><br><sub>انبار و موجودی</sub></td>
+<td align="center" width="50%"><img src="docs/media/light/categories.jpg" width="420" alt="Categories"><br><sub>Categories</sub></td>
+<td align="center" width="50%"><img src="docs/media/light/inventory.jpg" width="420" alt="Inventory"><br><sub>Inventory</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="docs/media/light/customers.jpg" width="420" alt="مشتریان"><br><sub>مشتریان</sub></td>
-<td align="center" width="50%"><img src="docs/media/light/coupons.jpg" width="420" alt="کوپن‌ها"><br><sub>کوپن‌ها</sub></td>
+<td align="center" width="50%"><img src="docs/media/light/customers.jpg" width="420" alt="Customers"><br><sub>Customers</sub></td>
+<td align="center" width="50%"><img src="docs/media/light/coupons.jpg" width="420" alt="Coupons"><br><sub>Coupons</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="docs/media/light/reports.jpg" width="420" alt="گزارش‌ها"><br><sub>گزارش‌ها</sub></td>
-<td align="center" width="50%"><img src="docs/media/light/notifications.jpg" width="420" alt="اعلان‌ها"><br><sub>اعلان‌ها</sub></td>
+<td align="center" width="50%"><img src="docs/media/light/reports.jpg" width="420" alt="Reports"><br><sub>Reports</sub></td>
+<td align="center" width="50%"><img src="docs/media/light/notifications.jpg" width="420" alt="Notifications"><br><sub>Notifications</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="docs/media/light/support.jpg" width="420" alt="پشتیبانی"><br><sub>پشتیبانی</sub></td>
-<td align="center" width="50%"><img src="docs/media/light/users.jpg" width="420" alt="کاربران و نقش‌ها"><br><sub>کاربران و نقش‌ها</sub></td>
+<td align="center" width="50%"><img src="docs/media/light/support.jpg" width="420" alt="Support"><br><sub>Support</sub></td>
+<td align="center" width="50%"><img src="docs/media/light/users.jpg" width="420" alt="Users and roles"><br><sub>Users and roles</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="docs/media/light/settings.jpg" width="420" alt="تنظیمات"><br><sub>تنظیمات</sub></td>
-<td align="center" width="50%"><img src="docs/media/light/profile.jpg" width="420" alt="پروفایل"><br><sub>پروفایل</sub></td>
+<td align="center" width="50%"><img src="docs/media/light/settings.jpg" width="420" alt="Settings"><br><sub>Settings</sub></td>
+<td align="center" width="50%"><img src="docs/media/light/profile.jpg" width="420" alt="Profile"><br><sub>Profile</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="docs/media/light/login.jpg" width="420" alt="ورود"><br><sub>ورود</sub></td>
+<td align="center" width="50%"><img src="docs/media/light/login.jpg" width="420" alt="Sign in"><br><sub>Sign in</sub></td>
 <td width="50%"></td>
 </tr>
 </table>
 
 </details>
 
-### نسخه موبایل
+### Mobile
 
 <table align="center">
 <tr>
-<td align="center" width="33%"><img src="docs/media/banner-mobile.jpg" width="240" alt="بنر موبایل"><br><sub>بنر موبایل</sub></td>
-<td align="center" width="33%"><img src="docs/media/mobile/dark/dashboard.jpg" width="240" alt="داشبورد موبایل — تیره"><br><sub>داشبورد — تیره</sub></td>
-<td align="center" width="33%"><img src="docs/media/mobile/light/dashboard.jpg" width="240" alt="داشبورد موبایل — روشن"><br><sub>داشبورد — روشن</sub></td>
+<td align="center" width="33%"><img src="docs/media/banner-mobile.jpg" width="240" alt="Mobile banner"><br><sub>Mobile banner</sub></td>
+<td align="center" width="33%"><img src="docs/media/mobile/dark/dashboard.jpg" width="240" alt="Mobile dashboard — Dark"><br><sub>Dashboard — Dark</sub></td>
+<td align="center" width="33%"><img src="docs/media/mobile/light/dashboard.jpg" width="240" alt="Mobile dashboard — Light"><br><sub>Dashboard — Light</sub></td>
 </tr>
 </table>
 
 <details>
-<summary><b>همه صفحه‌های موبایل — تم تیره و روشن</b> (برای مشاهده کلیک کنید)</summary>
+<summary><b>All mobile screens — Dark and light themes</b> (click to expand)</summary>
 
 <br>
 
-**تم تیره**
+**Dark theme**
 
 <table align="center">
 <tr>
-<td align="center" width="33%"><img src="docs/media/mobile/dark/dashboard.jpg" width="240" alt="داشبورد"><br><sub>داشبورد</sub></td>
-<td align="center" width="33%"><img src="docs/media/mobile/dark/orders.jpg" width="240" alt="سفارش‌ها"><br><sub>سفارش‌ها</sub></td>
-<td align="center" width="33%"><img src="docs/media/mobile/dark/products.jpg" width="240" alt="محصولات"><br><sub>محصولات</sub></td>
+<td align="center" width="33%"><img src="docs/media/mobile/dark/dashboard.jpg" width="240" alt="Dashboard"><br><sub>Dashboard</sub></td>
+<td align="center" width="33%"><img src="docs/media/mobile/dark/orders.jpg" width="240" alt="Orders"><br><sub>Orders</sub></td>
+<td align="center" width="33%"><img src="docs/media/mobile/dark/products.jpg" width="240" alt="Products"><br><sub>Products</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="docs/media/mobile/dark/reports.jpg" width="240" alt="گزارش‌ها"><br><sub>گزارش‌ها</sub></td>
-<td align="center" width="33%"><img src="docs/media/mobile/dark/support.jpg" width="240" alt="پشتیبانی"><br><sub>پشتیبانی</sub></td>
-<td align="center" width="33%"><img src="docs/media/mobile/dark/login.jpg" width="240" alt="ورود"><br><sub>ورود</sub></td>
+<td align="center" width="33%"><img src="docs/media/mobile/dark/reports.jpg" width="240" alt="Reports"><br><sub>Reports</sub></td>
+<td align="center" width="33%"><img src="docs/media/mobile/dark/support.jpg" width="240" alt="Support"><br><sub>Support</sub></td>
+<td align="center" width="33%"><img src="docs/media/mobile/dark/login.jpg" width="240" alt="Sign in"><br><sub>Sign in</sub></td>
 </tr>
 </table>
 
-**تم روشن**
+**Light theme**
 
 <table align="center">
 <tr>
-<td align="center" width="33%"><img src="docs/media/mobile/light/dashboard.jpg" width="240" alt="داشبورد"><br><sub>داشبورد</sub></td>
-<td align="center" width="33%"><img src="docs/media/mobile/light/orders.jpg" width="240" alt="سفارش‌ها"><br><sub>سفارش‌ها</sub></td>
-<td align="center" width="33%"><img src="docs/media/mobile/light/products.jpg" width="240" alt="محصولات"><br><sub>محصولات</sub></td>
+<td align="center" width="33%"><img src="docs/media/mobile/light/dashboard.jpg" width="240" alt="Dashboard"><br><sub>Dashboard</sub></td>
+<td align="center" width="33%"><img src="docs/media/mobile/light/orders.jpg" width="240" alt="Orders"><br><sub>Orders</sub></td>
+<td align="center" width="33%"><img src="docs/media/mobile/light/products.jpg" width="240" alt="Products"><br><sub>Products</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="docs/media/mobile/light/reports.jpg" width="240" alt="گزارش‌ها"><br><sub>گزارش‌ها</sub></td>
-<td align="center" width="33%"><img src="docs/media/mobile/light/support.jpg" width="240" alt="پشتیبانی"><br><sub>پشتیبانی</sub></td>
-<td align="center" width="33%"><img src="docs/media/mobile/light/login.jpg" width="240" alt="ورود"><br><sub>ورود</sub></td>
+<td align="center" width="33%"><img src="docs/media/mobile/light/reports.jpg" width="240" alt="Reports"><br><sub>Reports</sub></td>
+<td align="center" width="33%"><img src="docs/media/mobile/light/support.jpg" width="240" alt="Support"><br><sub>Support</sub></td>
+<td align="center" width="33%"><img src="docs/media/mobile/light/login.jpg" width="240" alt="Sign in"><br><sub>Sign in</sub></td>
 </tr>
 </table>
 
 </details>
 
-## اجرا
+## Getting started
 
 ```bash
 npm install
 npm run dev
 ```
 
-پنل روی http://localhost:3105 بالا می‌آید.
+The panel runs at http://localhost:3105.
 
 ```bash
 npm run build
@@ -176,37 +176,37 @@ npm run lint
 npm run typecheck
 ```
 
-## اتصال به وب‌سرویس
+## Connecting to a web service
 
-فایل `.env.local` بسازید:
+Create a `.env.local` file:
 
 ```env
 NEXT_PUBLIC_API_URL=https://api.example.com/v1
 ```
 
-با تنظیم این متغیر، پنل کالکشن‌ها را از API می‌خواند و ساخت/ویرایش/حذف را با توکن Bearer ذخیره‌شده هنگام ورود به همان API می‌فرستد. بدون آن، داده‌ها در مرورگر ذخیره می‌شوند و پنل کامل کار می‌کند. قرارداد اندپوینت‌ها در `lib/services.ts` و تایپ رکوردها در `lib/types.ts` است.
+When this variable is set, the panel reads collections from the API and sends create/update/delete requests to the same API with the Bearer token stored at sign-in. Without it, data is stored in the browser and the panel remains fully functional. The endpoint contract lives in `lib/services.ts` and record types in `lib/types.ts`.
 
-| متد | مسیر | توضیح |
+| Method | Path | Description |
 | --- | --- | --- |
-| POST | `/auth/login` | ورود، پاسخ `{ token, user }` |
-| GET | `/auth/me` | کاربر جاری |
-| GET/POST | `/products` `/categories` `/orders` `/customers` `/coupons` `/notifications` `/users` `/support/tickets` | لیست و ساخت |
-| GET/PUT/PATCH/DELETE | `/{resource}/{id}` | خواندن، ویرایش و حذف رکورد |
-| GET/POST | `/support/tickets/{id}/messages` | پیام‌های پشتیبانی |
-| GET | `/dashboard?range=14d` · `/reports?range=month` | آمار و گزارش |
-| GET/PUT | `/settings` · `/profile` | تنظیمات و پروفایل |
-| POST | `/uploads` | آپلود تصویر، پاسخ `{ url }` |
+| POST | `/auth/login` | Sign in; returns `{ token, user }` |
+| GET | `/auth/me` | Current user |
+| GET/POST | `/products` `/categories` `/orders` `/customers` `/coupons` `/notifications` `/users` `/support/tickets` | List and create |
+| GET/PUT/PATCH/DELETE | `/{resource}/{id}` | Read, update, and delete a record |
+| GET/POST | `/support/tickets/{id}/messages` | Support messages |
+| GET | `/dashboard?range=14d` · `/reports?range=month` | Stats and reports |
+| GET/PUT | `/settings` · `/profile` | Settings and profile |
+| POST | `/uploads` | Image upload; returns `{ url }` |
 
-## ساختار پروژه
+## Project structure
 
 ```
-app/          صفحه‌ها (App Router)
-components/   کامپوننت‌های مشترک: پوسته، چارت، کنترل‌ها، فرم محصول
-lib/          تایپ‌ها، کلاینت API، سرویس‌ها، استور و داده آغازین
-public/       لوگو، فاوآیکون و فونت
-docs/media/   بنرها، اسکرین‌شات‌ها و ویدیوی معرفی
+app/          Pages (App Router)
+components/   Shared components: shell, charts, controls, product form
+lib/          Types, API client, services, store, and seed data
+public/       Logo, favicon, and fonts
+docs/media/   Banners, screenshots, and introduction video
 ```
 
-## مجوز
+## License
 
 MIT — Mohammad Reza Hosseini
